@@ -1,5 +1,5 @@
 import maya.cmds as cmds
-from umbraAuto.utils import curveShapes
+from umbra_controls.utils import curveShapes
 
 def getSelectedObjects():
     # Get the list of selected objects in the scene

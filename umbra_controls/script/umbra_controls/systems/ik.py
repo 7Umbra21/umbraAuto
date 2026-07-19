@@ -1,5 +1,5 @@
 import maya.cmds as cmds
-from umbraAuto.utils import curveShapes, utils
+from umbra_controls.utils import curveShapes, utils
 
 def makeIK(inputJnts = None ,size = 5.0, color = "magenta", pv = True, namePrefix = "", foot = False):   
     """

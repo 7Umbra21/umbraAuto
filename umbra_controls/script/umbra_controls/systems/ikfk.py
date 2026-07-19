@@ -1,8 +1,8 @@
 #IK/FK Switch Script by Justin Song
 
 import maya.cmds as cmds
-from umbraAuto.utils import curveShapes, utils
-from umbraAuto.modules import ribbon #(WIP)
+from umbra_controls.utils import curveShapes, utils
+from umbra_controls.systems import ribbon #(WIP)
 #Imports the maya module to create and attach the nodes needed for this script to function
 #Imports functions from curveShapes and utils in the AutoRig to create controls
 #Imports ribbon for stretchy limb setup (WIP)
